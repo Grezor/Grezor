@@ -25,7 +25,7 @@
 
 #### ⭐ Recent Stars
 
-- [diamondburned/arikawa](https://github.com/diamondburned/arikawa) - A Golang library and framework for the Discord API. (4 weeks ago)
+- [diamondburned/arikawa](https://github.com/diamondburned/arikawa) - A Golang library and framework for the Discord API. (1 month ago)
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers  (1 month ago)
 - [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) - Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust. (1 month ago)
 - [OpenEPaperLink/OpenEPaperLink](https://github.com/OpenEPaperLink/OpenEPaperLink) - The OpenEPaperLink core project (1 month ago)
