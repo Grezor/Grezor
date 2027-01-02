@@ -29,7 +29,7 @@
 - [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux. (1 month ago)
 - [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) - Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust. (1 month ago)
 - [OpenEPaperLink/OpenEPaperLink](https://github.com/OpenEPaperLink/OpenEPaperLink) - The OpenEPaperLink core project (1 month ago)
-- [AR13X3/halation](https://github.com/AR13X3/halation) - Design animated gradient backgrounds in your browser (textured glass, liquid surfaces, seamless video loops), and 3D flowers and bouquets to send as a link. Free and open source. (1 month ago)
+- [AR13X3/halation](https://github.com/AR13X3/halation) - Design animated gradient backgrounds in your browser (textured glass, liquid surfaces, seamless video loops), and 3D flowers and bouquets to send as a link. Free and open source. (2 months ago)
 - [docker-library/php](https://github.com/docker-library/php) - Docker Official Image packaging for PHP (2 months ago)
 - [sway-agency/tv](https://github.com/sway-agency/tv) - Open source Android TV and Google TV launcher: minimal, ad-free home screen, one-command reversible debloat, fireplace screensaver. Set up by AI over ADB. (2 months ago)
 - [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting. (2 months ago)
